@@ -1,0 +1,374 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: sans-serif;
+    list-style: none;
+    scroll-behavior: smooth;
+}
+        
+:root{
+    --background: rgb(152, 124, 124);
+    --second-background:rgb(21,21,21)
+}
+body{
+    min-height: 100vh;
+    background-color: var(--background);
+}
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 2em 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: aquamarine;
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 3em;
+}
+nav ul a{
+    color: rgb(219, 134, 134);
+    opacity: 0.7;
+    transition: 0.2s ease-in-out;
+}
+ nav ul a:hover{
+    opacity: 1;
+}
+ .logo{
+    font-size: 2em;
+    color: blueviolet;
+    font-weight: 800;
+    opacity: 0.8;
+    transition: 0.2s ease-in-out;
+ }
+ .logo:hover{
+    opacity: 1;
+ }
+ .btn{
+    color: blueviolet;
+    padding: 0.5em 1em;
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 1.1em;
+    border-radius: 10px;
+    border: 2px solid #ec0909;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+ }
+ .btn{
+    background-color: #ffffff;
+    color: var(--background);
+ }
+ span{
+    background: linear-gradient(to right, #7fb440, #c6f106);
+    background-clip: text;
+    color: transparent;
+ }
+ #menu{
+    color: #ffffff;
+    font-size: 3em;
+    display: none;
+ }
+ section{
+    min-height: 100vh;
+    padding: 5% 15%;
+
+ }
+ #HOME{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    color: #ffffff;
+ }
+
+ #HOME img{
+    width: 20vw;
+    border-radius: 50%;
+    margin-top: 3em;
+ }
+ .info-box{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5em;
+    max-width: 600;
+ }
+ .info-box h1{
+    font-size: 3em;
+    font-weight: 500;
+ }
+ .info-box h3{
+    font-size: 2em;
+    font-weight: 400;
+    gap: 5px;
+ }
+ .info-box p{
+    opacity: 0.8;
+ }
+ .btn-box{
+    display: flex;
+    gap: 2em;
+ }
+ .btn-box .btn:nth-of-type(2){
+    background-color: #ffffff;
+    color: var(--background);
+ }
+ .btn-box .btn:nth-of-type(2) :hover{
+    background-color: var(--background);
+    color: rgb(20, 219, 153);
+ }
+ ::-webkit-scrollbar{
+    width: 10px;
+    background-color: var(--background);
+ }
+ ::-webkit-scrollbar-thumb{
+       background:linear-gradient(to bottom, #c6f106, #77abda)
+ }
+
+ #ABOUT{
+    background: var(--background);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5em;
+ }
+ #ABOUT img{
+    width: 30vw;
+    border-radius: 1em;
+ }
+ .about-box{
+    display: flex;
+    gap: 2em;
+    text-align: left;
+    flex-direction: column;
+ }
+ .about-box h1{
+    font-size: 5em;
+ }
+ .about-box p{
+    color: #ffffff;
+    opacity: 0.8;
+ }
+ .OurServices{
+    gap: 10em;
+    display: flex;
+    text-align: left;
+ }
+ .OurServices ul{
+    font-size: 1.3em;
+    font-weight: 300;
+    display: flex;
+    flex-direction: column;
+    color: #c2ed18;
+    opacity: 0.8;
+    align-items: baseline;
+ }
+
+ .OurServices ul li span{
+   display: flex;
+   align-items: center;
+   gap: 0.5em;
+   font-size: 1em;
+   transition: 0.3s ease-in-out;
+ }
+
+ .OurServices ul li :hover{
+   transform: translateX(10px);
+ }
+
+ .OurServices ul li i{
+   font-size: 1.2em;
+ }
+
+ .about-box h2{
+   font-size: 2.5em;
+ }
+ #advertise{
+   background-color: var(--background);
+ }
+ .header{
+   text-align: center;
+   margin: 0.5em 0em;
+   font-size: 5em;
+ }
+ .advertise-container{
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+   gap: 2em;
+ }
+ .box{
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   border: 3px solid rgba(49, 49, 49, 49);
+   border-radius: 0.5em;
+   overflow: hidden;
+   object-fit: cover;
+   padding: 1em;
+   gap: 1em;
+   color: white;
+   cursor: pointer;
+   transition: 0.3s ease-in-out;
+   
+ }
+ .box :hover{
+   border:3px dotted rgb(82, 47, 76)
+ }
+ .box p{
+   opacity: 0.8;
+ }
+ .box h1{
+   font-size: 2em;
+ }
+ .box img{
+   min-width: 250px;
+   border: 0.5em;
+ }
+
+ #contact{
+   background-color: var(--second-background);
+   opacity: 0.8;
+ }
+ form{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   gap: 2em;
+ }
+ form.input-box{
+   display: flex;
+   flex-direction: column;
+   align-items: baseline;
+   gap: 1em;
+ }
+ .input-box span{
+   font-size: 1em;
+ }
+ form input{
+   font-size: 1em;
+   padding: 1em 2em;
+   border-radius: 0.5em;
+   border: none;
+   outline: none;
+}
+form input:focus{
+   background-color: rgba(77, 84, 62, 0.742);
+}
+
+footer{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 10em;
+   bottom: 1em;
+   background-color: var(--background);
+   width: 100%;
+   padding: 2em 5%;
+}
+ .col-left{
+   display: flex;
+   flex-direction: column;
+   gap: 1em;
+ }
+ .col-box{
+   display: flex;
+   align-items: center;
+   gap: 1em;
+ }
+ .col-box i{
+   font-size: 2em;
+ }
+ .col-box span{
+   font-size: 1.2em;
+ }
+ .col-right{
+   display: flex;
+   flex-direction: column;
+   gap: 0.5em;
+   color: white;
+   max-width: 500px;
+ }
+ .col-box .social-icons{
+   display: flex;
+   align-items: baseline;
+   justify-content: left;
+   gap: 1em;
+ }
+
+ @media(max-width:968){
+   section{padding: 8em 15%;
+   }
+   nav .btn{
+      display: none;
+   }
+   #HOME{
+      display: block;
+   }
+   .links{
+      position: absolute;
+      top: 100%;
+      width: 100%;
+      padding: 1em 3em;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: #0f0f0fed;
+      display: none;
+    }
+   .links a{
+      margin: 2em 0;
+      font-size: 1.5em;
+      display: block;
+      color:white ;
+   }
+   .links :active{
+      display: block;
+   }
+   #HOME h1{
+      font-size: 4em;
+   }
+   #HOME h3{
+      font-size: 2em;
+   }
+   #HOME img{
+      width: 24vw;
+   }
+   #about{
+      flex-direction: column;
+   }
+   #about img{
+      width: 32vw;
+   }
+   #about h1{
+      font-size: 3em;
+   }
+   #about ul{
+      font-size: 1em;
+   }
+ }
+  @media(max-width:768){
+    #HOME h1{
+      font-size: 2.5em;
+   }
+   #HOME h3{
+      font-size: 1.5em;
+   }
+   #HOME img{
+      width: 32vw;
+   }
+   
+ }
+
+
+
